@@ -1,0 +1,5 @@
+# Large model files
+car_damage_resnet/
+car_damage_resnet.zip
+*.h5
+*.zip
